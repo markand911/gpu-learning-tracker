@@ -1,0 +1,33 @@
+.gitattributes
+  s_aded43d6d5dece::t_b30d1265aca10e 1-12
+.gitignore
+  s_aded43d6d5dece::t_530bfb86fa58d3 1-21
+api/Dockerfile
+  s_aded43d6d5dece::t_b2b1de1b57785a 1-17
+api/package-lock.json
+  s_aded43d6d5dece::t_326e5c23fb462e 1-1003
+api/src/index.ts
+  s_aded43d6d5dece::t_d4d0aa6e4e9c22 1-45
+docs/learning-pathway.md
+  s_aded43d6d5dece::t_da673fe629caa8 1-219
+store/app/main.py
+  s_aded43d6d5dece::t_fae2c0eb2f96b7 1-219
+web/package-lock.json
+  s_aded43d6d5dece::t_6bf3bcd8f721a6 1-1903
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a6612502c9d53e39d493e2c3aff8cef8809a8b48",
+  "prompts": {},
+  "sessions": {
+    "s_aded43d6d5dece": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a271ed-a94a-73b1-aceb-f06b783f76c9",
+        "model": "smart_router"
+      },
+      "human_author": "markand <markand911@users.noreply.github.com>"
+    }
+  }
+}
